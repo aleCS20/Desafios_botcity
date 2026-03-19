@@ -1,5 +1,7 @@
 Desafios de Automação com BotCity Framework
+
 🤖 Sobre o Framework BotCity
+
 A BotCity é uma plataforma de RPA de última geração baseada em Python que permite o desenvolvimento
 de robôs de alta performance. Diferente de ferramentas low-code tradicionais, o framework possibilita 
 a criação de automações "as-code", oferecendo total flexibilidade para integrar bibliotecas de IA, 
